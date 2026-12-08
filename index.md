@@ -86,5 +86,5 @@ This policy may be updated as AgentDesk's features and practices change. The lat
 
 For privacy questions or data-related requests:
 
-**[Your business or legal name]**  
-**Email:** [Your contact email]
+**[Agent Desk]**  
+**Email:** [aliza1239876@gmail.com]
